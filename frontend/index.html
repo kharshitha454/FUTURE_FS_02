@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mini CRM Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>Mini CRM</h2>
+    <nav>
+      <a href="#" class="active">Dashboard</a>
+      <a href="#">Leads</a>
+    </nav>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <h1>Lead Management</h1>
+      <button id="openModal">+ Add Lead</button>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="card" id="totalLeads">Total Leads: 0</div>
+      <div class="card" id="newLeads">New: 0</div>
+      <div class="card" id="contactedLeads">Contacted: 0</div>
+      <div class="card" id="convertedLeads">Converted: 0</div>
+    </div>
+
+    <!-- Search -->
+    <input type="text" id="search" placeholder="Search leads..." />
+
+    <!-- Leads Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Phone</th>
+          <th>Source</th>
+          <th>Status</th>
+          <th>Notes</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="leadsTable"></tbody>
+    </table>
+  </div>
+
+  <!-- Add Lead Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <h2>Add New Lead</h2>
+      <input type="text" id="name" placeholder="Full Name" />
+      <input type="email" id="email" placeholder="Email" />
+      <input type="text" id="phone" placeholder="Phone" />
+      <input type="text" id="source" placeholder="Source (e.g. Website)" />
+      <textarea id="notes" placeholder="Notes"></textarea>
+      <div class="modal-btns">
+        <button id="saveLead">Save Lead</button>
+        <button id="closeModal">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
